@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "clericwarts",
+	"version": "${version}",
+	"name": "Cleric Wart Farming",
+	"description": "Clerics harvest mature nether wart on soul sand, replant it and pick up nether wart from the ground. Inspired by the clericsFarmWarts rule from Carpet Extra. Beta.",
+	"authors": [
+		"Seigmannen"
+	],
+	"contact": {
+		"homepage": "https://github.com/Seigmannen/ClericWarts",
+		"sources": "https://github.com/Seigmannen/ClericWarts",
+		"issues": "https://github.com/Seigmannen/ClericWarts/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/clericwarts/icon.png",
+	"environment": "*",
+	"mixins": [
+		"clericwarts.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.seigmannen.clericwarts.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"HarvestFarmlandMixin",
+		"VillagerMixin",
+		"VillagerProfessionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

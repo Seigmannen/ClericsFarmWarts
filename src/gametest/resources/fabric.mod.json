@@ -1,0 +1,17 @@
+{
+	"schemaVersion": 1,
+	"id": "clericwarts-test",
+	"version": "1.0.0",
+	"name": "Cleric Wart Farming Tests",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-gametest": [
+			"com.seigmannen.clericwarts.test.WartFarmingTests"
+		]
+	},
+	"depends": {
+		"clericwarts": "*",
+		"fabric-gametest-api-v1": "*"
+	}
+}
