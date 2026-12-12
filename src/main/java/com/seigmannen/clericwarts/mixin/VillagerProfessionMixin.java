@@ -4,7 +4,7 @@ import com.google.common.collect.ImmutableSet;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
-import net.minecraft.core.Registry;
+import net.minecraft.core.WritableRegistry;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.world.entity.ai.village.poi.PoiType;
@@ -26,8 +26,8 @@ import org.spongepowered.asm.mixin.injection.At;
 @Mixin(VillagerProfession.class)
 public abstract class VillagerProfessionMixin {
 	@Shadow
-	private static VillagerProfession register(
-		Registry<VillagerProfession> registry,
+	private static void register(
+		WritableRegistry<VillagerProfession> registry,
 		ResourceKey<VillagerProfession> name,
 		ResourceKey<PoiType> jobSite,
 		ImmutableSet<Item> requestedItems,
@@ -40,19 +40,20 @@ public abstract class VillagerProfessionMixin {
 
 	@WrapOperation(method = "bootstrap", at = @At(
 		value = "INVOKE",
-		target = "Lnet/minecraft/world/entity/npc/villager/VillagerProfession;register(Lnet/minecraft/core/Registry;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/sounds/SoundEvent;Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;)Lnet/minecraft/world/entity/npc/villager/VillagerProfession;"
+		target = "Lnet/minecraft/world/entity/npc/villager/VillagerProfession;register(Lnet/minecraft/core/WritableRegistry;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/resources/ResourceKey;Lnet/minecraft/sounds/SoundEvent;Lit/unimi/dsi/fastutil/ints/Int2ObjectMap;)V"
 	))
-	private static VillagerProfession clericwarts$addSoulSand(
-		Registry<VillagerProfession> registry,
+	private static void clericwarts$addSoulSand(
+		WritableRegistry<VillagerProfession> registry,
 		ResourceKey<VillagerProfession> name,
 		ResourceKey<PoiType> jobSite,
 		@Nullable SoundEvent workSound,
 		Int2ObjectMap<ResourceKey<TradeSet>> trades,
-		Operation<VillagerProfession> original
+		Operation<Void> original
 	) {
 		if (name == VillagerProfession.CLERIC) {
-			return register(registry, name, jobSite, ImmutableSet.of(), ImmutableSet.of(Blocks.SOUL_SAND), workSound, trades);
+			register(registry, name, jobSite, ImmutableSet.of(), ImmutableSet.of(Blocks.SOUL_SAND), workSound, trades);
+			return;
 		}
-		return original.call(registry, name, jobSite, workSound, trades);
+		original.call(registry, name, jobSite, workSound, trades);
 	}
 }

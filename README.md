@@ -1,14 +1,10 @@
 # Cleric Wart Farming
 
-> **⚠️ BETA**
-> This is a beta release. Expect bugs, and back up your worlds before using it.
-> Dette er en beta. Regn med feil, og ta backup av verdenene dine før du bruker den.
-
 [English](#english) · [Norsk](#norsk)
 
 ## English
 
-A Fabric mod for Minecraft 26.3 that lets clerics farm nether wart, inspired by the `clericsFarmWarts` rule from [Carpet Extra](https://github.com/gnembon/carpet-extra). Always on, no Carpet needed.
+A Fabric mod for Minecraft 26.4 that lets clerics farm nether wart, inspired by the `clericsFarmWarts` rule from [Carpet Extra](https://github.com/gnembon/carpet-extra). Always on, no Carpet needed.
 
 ### What it does
 
@@ -28,11 +24,11 @@ The `mobGriefing` game rule (`mob_griefing`) must be on, as for farmer farms.
 
 ### Requirements
 
-Minecraft 26.3, Fabric Loader 0.19.5+, Fabric API, Java 25. The mod only changes server logic, so on a server only the server needs it.
+Minecraft 26.4, Fabric Loader 0.20.1+, Fabric API, Java 25. The mod only changes server logic, so on a server only the server needs it.
 
 ## Norsk
 
-En Fabric-mod for Minecraft 26.3 som lar clerics dyrke nether wart, inspirert av regelen `clericsFarmWarts` fra [Carpet Extra](https://github.com/gnembon/carpet-extra). Alltid på, Carpet trengs ikke.
+En Fabric-mod for Minecraft 26.4 som lar clerics dyrke nether wart, inspirert av regelen `clericsFarmWarts` fra [Carpet Extra](https://github.com/gnembon/carpet-extra). Alltid på, Carpet trengs ikke.
 
 ### Hva den gjør
 
@@ -52,7 +48,7 @@ Spillregelen `mob_griefing` må være på, akkurat som for bondefarmer.
 
 ### Krav
 
-Minecraft 26.3, Fabric Loader 0.19.5+, Fabric API, Java 25. Moden endrer bare serverlogikk, så på en server trenger bare serveren den.
+Minecraft 26.4, Fabric Loader 0.20.1+, Fabric API, Java 25. Moden endrer bare serverlogikk, så på en server trenger bare serveren den.
 
 ## Building / Bygging
 
